@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Milan Coffee</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#081d46;
+    color:white;
+    font-family:'Times New Roman', serif;
+}
+
+/* LOGIN & HOME */
+.page{
+    min-height:100vh;
+}
+
+.phone{
+    width:390px;
+    min-height:844px;
+    margin:auto;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo{
+    width:170px;
+    height:170px;
+    border:3px solid white;
+    border-radius:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.logo h1{
+    margin:0;
+    font-size:55px;
+}
+
+.logo h2{
+    margin:0;
+    font-size:50px;
+}
+
+.form-control{
+    background:#204891;
+    border:none;
+    color:white;
+}
+
+.btn-milan{
+    width:250px;
+    margin:10px;
+    background:#2d58b8;
+    color:white;
+}
+
+.btn-milan:hover{
+    background:#3e6ccc;
+    color:white;
+}
+
+/* MENU PAGE */
+
+.menu-page{
+    display:none;
+}
+
+.menu-container{
+    max-width:1200px;
+    margin:20px auto;
+    padding:40px;
+    border:3px solid white;
+    background:#00184f;
+}
+
+.header-menu{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.header-text{
+    width:220px;
+    text-align:center;
+    border-top:1px solid white;
+    border-bottom:1px solid white;
+    padding:10px;
+    letter-spacing:3px;
+}
+
+.logo-header{
+    text-align:center;
+}
+
+.title-menu{
+    text-align:center;
+    margin:40px 0;
+    letter-spacing:10px;
+    font-size:50px;
+}
+
+.section-title{
+    font-size:28px;
+    border-bottom:1px solid rgba(255,255,255,.5);
+    margin-bottom:15px;
+    padding-bottom:5px;
+}
+
+.menu-item{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:6px;
+}
+
+.footer-text{
+    text-align:center;
+    margin-top:30px;
+    font-size:26px;
+    font-style:italic;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div id="homePage" class="page">
+
+<div class="phone">
+
+<div class="logo">
+    ☕
+    <h2>milan</h2>
+    <small>COFFEE</small>
+</div>
+
+<button class="btn btn-milan"
+onclick="showPage('menuMakanan')">
+MENU MAKANAN
+</button>
+
+<button class="btn btn-milan"
+onclick="showPage('menuMinuman')">
+MENU MINUMAN
+</button>
+
+<button class="btn btn-milan"
+onclick="showPage('menuDessert')">
+MENU DESSERT
+</button>
+
+</div>
+
+</div>
+
+<!-- MENU MAKANAN -->
+<div id="menuMakanan" class="menu-page">
+
+<div class="menu-container">
+
+<button class="btn btn-outline-light mb-4"
+onclick="backHome()">
+← Kembali
+</button>
+
+<div class="header-menu">
+
+<div class="header-text">
+GOOD COFFEE
+</div>
+
+<div class="logo-header">
+<h1>☕</h1>
+<h1>milan</h1>
+<small>COFFEE</small>
+</div>
+
+<div class="header-text">
+GOOD TIME
+</div>
+
+</div>
+
+<h1 class="title-menu">
+• MENU MAKANAN •
+</h1>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h3 class="section-title">
+MIE SUDUT NUSANTARA
+</h3>
+
+<div class="menu-item"><span>Mie Kuah Merah</span><span>23 Rb</span></div>
+<div class="menu-item"><span>Mie Kuah Kari</span><span>24 Rb</span></div>
+<div class="menu-item"><span>Mie Kuah Sapi</span><span>27 Rb</span></div>
+<div class="menu-item"><span>Mie Kuah Ayam</span><span>21 Rb</span></div>
+
+<br>
+
+<h3 class="section-title">
+MAKAN NGOPI NONGKI
+</h3>
+
+<div class="menu-item"><span>Nasi Goreng Sapi Cabe Ijo</span><span>30 Rb</span></div>
+<div class="menu-item"><span>Nasi Goreng Rempah</span><span>30 Rb</span></div>
+<div class="menu-item"><span>Nasi Goreng Nusantara</span><span>29 Rb</span></div>
+
+</div>
+
+<div class="col-md-6">
+
+<h3 class="section-title">
+SAPI & IKAN RASA LOKAL
+</h3>
+
+<div class="menu-item"><span>Nasi Kribo Sapi Matah</span><span>29 Rb</span></div>
+<div class="menu-item"><span>Nasi Kribo Cabe Ijo</span><span>29 Rb</span></div>
+<div class="menu-item"><span>Nasi Nila Bakar</span><span>35 Rb</span></div>
+
+</div>
+
+</div>
+
+<div class="footer-text">
+Good Coffee, Good Time
+</div>
+
+</div>
+
+</div>
+
+<!-- MENU MINUMAN -->
+<div id="menuMinuman" class="menu-page">
+
+<div class="menu-container">
+
+<button class="btn btn-outline-light mb-4"
+onclick="backHome()">
+← Kembali
+</button>
+
+<div class="header-menu">
+
+<div class="header-text">GOOD COFFEE</div>
+
+<div class="logo-header">
+<h1>☕</h1>
+<h1>milan</h1>
+<small>COFFEE</small>
+</div>
+
+<div class="header-text">GOOD TIME</div>
+
+</div>
+
+<h1 class="title-menu">
+• MENU MINUMAN •
+</h1>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h3 class="section-title">
+COFFEE BASED
+</h3>
+
+<div class="menu-item"><span>Espresso</span><span>18 Rb</span></div>
+<div class="menu-item"><span>Americano</span><span>20 Rb</span></div>
+<div class="menu-item"><span>Cappuccino</span><span>25 Rb</span></div>
+<div class="menu-item"><span>Cafe Latte</span><span>25 Rb</span></div>
+<div class="menu-item"><span>Mocha Latte</span><span>28 Rb</span></div>
+
+</div>
+
+<div class="col-md-6">
+
+<h3 class="section-title">
+NON COFFEE
+</h3>
+
+<div class="menu-item"><span>Matcha Latte</span><span>28 Rb</span></div>
+<div class="menu-item"><span>Chocolate</span><span>25 Rb</span></div>
+<div class="menu-item"><span>Taro Latte</span><span>27 Rb</span></div>
+
+<br>
+
+<h3 class="section-title">
+TEA & REFRESHMENT
+</h3>
+
+<div class="menu-item"><span>Lemon Tea</span><span>15 Rb</span></div>
+<div class="menu-item"><span>Lychee Tea</span><span>22 Rb</span></div>
+<div class="menu-item"><span>Orange Juice</span><span>20 Rb</span></div>
+
+</div>
+
+</div>
+
+<div class="footer-text">
+Good Coffee, Good Time
+</div>
+
+</div>
+
+</div>
+
+<!-- MENU DESSERT -->
+<div id="menuDessert" class="menu-page">
+
+<div class="menu-container">
+
+<button class="btn btn-outline-light mb-4"
+onclick="backHome()">
+← Kembali
+</button>
+
+<div class="header-menu">
+
+<div class="header-text">GOOD COFFEE</div>
+
+<div class="logo-header">
+<h1>☕</h1>
+<h1>milan</h1>
+<small>COFFEE</small>
+</div>
+
+<div class="header-text">GOOD TIME</div>
+
+</div>
+
+<h1 class="title-menu">
+• MENU DESSERT •
+</h1>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h3 class="section-title">
+CAKE & PASTRY
+</h3>
+
+<div class="menu-item"><span>Cheesecake</span><span>28 Rb</span></div>
+<div class="menu-item"><span>Red Velvet Cake</span><span>30 Rb</span></div>
+<div class="menu-item"><span>Tiramisu Cake</span><span>32 Rb</span></div>
+<div class="menu-item"><span>Chocolate Cake</span><span>30 Rb</span></div>
+
+</div>
+
+<div class="col-md-6">
+
+<h3 class="section-title">
+ICE CREAM & SWEETS
+</h3>
+
+<div class="menu-item"><span>Vanilla Ice Cream</span><span>18 Rb</span></div>
+<div class="menu-item"><span>Chocolate Ice Cream</span><span>18 Rb</span></div>
+<div class="menu-item"><span>Brownies Ice Cream</span><span>28 Rb</span></div>
+<div class="menu-item"><span>Waffle Ice Cream</span><span>30 Rb</span></div>
+
+</div>
+
+</div>
+
+<div class="footer-text">
+Good Coffee, Good Time
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function showPage(id){
+
+    document.getElementById("homePage").style.display="none";
+
+    document.getElementById("menuMakanan").style.display="none";
+    document.getElementById("menuMinuman").style.display="none";
+    document.getElementById("menuDessert").style.display="none";
+
+    document.getElementById(id).style.display="block";
+}
+
+function backHome(){
+
+    document.getElementById("homePage").style.display="block";
+
+    document.getElementById("menuMakanan").style.display="none";
+    document.getElementById("menuMinuman").style.display="none";
+    document.getElementById("menuDessert").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
